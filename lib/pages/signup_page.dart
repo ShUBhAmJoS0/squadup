@@ -18,7 +18,6 @@ class _SignupPageState extends State<SignupPage> {
   final TextEditingController passwordController = TextEditingController();
   final TextEditingController confirmController = TextEditingController();
 
-  // Runs when the user taps Create account.
   void signup() {
     if (formKey.currentState!.validate()) {
       // Remove all old pages so back does not return to login.

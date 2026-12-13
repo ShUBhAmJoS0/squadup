@@ -18,7 +18,7 @@ class _LoginPageState extends State<LoginPage> {
   final TextEditingController emailController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
 
-  // Runs when the user taps Login.
+  
   void login() {
     // validate() runs every validator; true means all fields are OK.
     if (formKey.currentState!.validate()) {

@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-// Empty for now. We will build this in the next sprint.
 class DashboardPage extends StatelessWidget {
   const DashboardPage({super.key});
 

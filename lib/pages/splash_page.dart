@@ -3,7 +3,7 @@ import 'package:squadup/pages/onboarding_page.dart';
 import 'package:squadup/theme/app_colors.dart';
 import 'package:squadup/widgets/logo.dart';
 
-// Shows the logo for 3 seconds, then goes to the onboarding pages.
+
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
 
@@ -16,13 +16,13 @@ class _SplashPageState extends State<SplashPage> {
   void initState() {
     super.initState();
 
-    // Wait 3 seconds, then open the onboarding page.
+
     Future.delayed(const Duration(seconds: 3), () {
       // Do nothing if this page is already closed.
       if (!mounted) {
         return;
       }
-      // pushReplacement so the user cannot come back to the splash.
+      
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (context) => const OnboardingPage()),

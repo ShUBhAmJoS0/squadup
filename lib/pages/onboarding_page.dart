@@ -57,7 +57,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
     );
   }
 
-  // Next slide, or login if this is the last slide.
+ 
   void next() {
     if (currentPage == items.length - 1) {
       goToLogin();
@@ -97,7 +97,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                 ),
               ),
 
-              // Middle: the slides
+              
               Expanded(
                 child: PageView.builder(
                   controller: controller,
@@ -169,7 +169,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
 
               const SizedBox(height: 32),
 
-              // Bottom: Next / Get Started
+              
               PrimaryButton(
                 text: isLast ? 'Get Started' : 'Next',
                 onPressed: next,
