@@ -10,7 +10,7 @@ class Logo extends StatelessWidget {
     return ClipRRect(
       borderRadius: BorderRadius.circular(size * 0.3375),
       child: Image.asset(
-        'Assets/logo.png',
+        'Assets/image/logo.png',
         width: size,
         height: size,
         fit: BoxFit.contain,

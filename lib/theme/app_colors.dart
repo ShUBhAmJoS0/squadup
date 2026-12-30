@@ -10,4 +10,10 @@ class AppColors {
   static const Color border = Color(0xFFE5E7EB);
   static const Color dark = Color(0xFF0F1F17); // logo background
   static const Color error = Color(0xFFDC2626);
+  static const Color background = Color(
+    0xFFF7F9F8,
+  ); // dashboard page background
+  static const Color soft = Color(0xFFF3F4F6); // light grey chips
+  static const Color green = Color(0xFF22C55E); // green numbers and active tab
+  static const Color orange = Color(0xFFF59E0B); // orange numbers
 }

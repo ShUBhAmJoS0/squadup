@@ -59,7 +59,17 @@ flutter:
   uses-material-design: true
 
   assets:
-    - Assets/logo.png
+    - Assets/image/logo.png
+
+  fonts:
+    - family: OpenSans
+      fonts:
+        - asset: Assets/fonts/OpenSans-Regular.ttf
+          weight: 400
+        - asset: Assets/fonts/OpenSans-Bold.ttf
+          weight: 700
+        - asset: Assets/fonts/OpenSans-Italic.ttf
+          style: italic
 
   # To add assets to your application, add an assets section, like this:
   # assets:
