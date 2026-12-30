@@ -1,8 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:squadup/data/dashboard_data.dart';
+import 'package:squadup/pages/bottom_navigation/app_bottom_nav.dart';
+import 'package:squadup/pages/bottom_navigation/coming_soon_tab.dart';
 import 'package:squadup/theme/app_colors.dart';
-import 'package:squadup/widgets/app_bottom_nav.dart';
-import 'package:squadup/widgets/coming_soon_tab.dart';
 import 'package:squadup/widgets/dashboard_header.dart';
 import 'package:squadup/widgets/dashboard_search_row.dart';
 import 'package:squadup/widgets/pending_invites_card.dart';
